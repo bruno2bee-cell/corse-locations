@@ -9,10 +9,23 @@ export const metadata: Metadata = {
 
 export default function ContactPage() {
   return (
-    <div className="mx-auto max-w-4xl px-6 py-20">
-      <p className="font-mono text-xs uppercase tracking-[0.2em] text-terracotta">Contact</p>
-      <h1 className="mt-3 font-display text-4xl text-dusk-900">Parlons de votre séjour</h1>
-      <p className="mt-4 max-w-lg text-dusk-700">
+          <div className="mt-10 grid gap-12 lg:grid-cols-[1fr_320px]">
+        <div>
+          <ContactForm />
+          <p className="mt-4 text-xs text-dusk-500">
+            Vos données sont utilisées uniquement pour répondre à votre
+            demande. En savoir plus :{" "}
+            <a
+              href="/confidentialite"
+              className="underline decoration-terracotta decoration-2 underline-offset-2 hover:text-terracotta"
+            >
+              Politique de confidentialité
+            </a>
+            .
+          </p>
+        </div>
+
+        <aside className="space-y-6 text-sm text-dusk-700">
         Question sur une location, une date, un accès... nous répondons
         généralement sous 24h.
       </p>
