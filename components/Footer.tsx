@@ -28,8 +28,8 @@ export function Footer() {
             <ul className="mt-3 space-y-2 text-sm text-whitewash/80">
               <li><Link href="/contact" className="hover:text-stone-200">Formulaire de contact</Link></li>
              <li>
-  <a href="mailto:bruno2bee@gmail.com" className="hover:text-stone-200">
-    bruno2bee@gmail.com
+    <a href="mailto:contact@tignoso.com" className="hover:text-stone-200">
+    contact@tignoso.com
   </a>
 </li>
 <li>
