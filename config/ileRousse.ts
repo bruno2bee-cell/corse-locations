@@ -3,29 +3,9 @@
 // Modifie librement les textes ci-dessous, comme pour config/region.ts.
 // ============================================================================
 
-export interface GuideItem {
-  name: string;
-  text: string;
-}
+import type { TownGuide } from "@/config/guides";
 
-export interface GuideSection {
-  slug: string; // ancre dans la page : /corse/ile-rousse#histoire
-  title: string;
-  paragraphs: string[];
-  items?: GuideItem[];
-  image?: string; // chemin vers /public/images/... (texte alternatif dans config/imageAlts.ts)
-}
-
-export const ileRousseIntro = {
-  name: "L'Île-Rousse",
-  subtitle: "Lisula, joyau de la Balagne en Haute-Corse",
-  heroImage: "/images/corse/ile-rousse-phare-tramonto.jpg",
-  paragraphs: [
-    "L'Île-Rousse (Lisula en corse) est une charmante station balnéaire de la côte nord-ouest de la Corse, à environ 25 km de Calvi et 68 km de Bastia. Petite cité d'environ 3 000 à 3 200 habitants sur seulement 2,5 km², elle offre une atmosphère élégante et détendue, entre douceur de vivre méditerranéenne et authenticité corse. Elle est labellisée « Petite Cité de Caractère ».",
-  ],
-};
-
-export const ileRousseSections: GuideSection[] = [
+const sections: TownGuide["sections"] = [
   {
     slug: "histoire",
     title: "Histoire et identité",
@@ -155,5 +135,21 @@ export const ileRousseSections: GuideSection[] = [
   },
 ];
 
-export const ileRousseConclusion =
-  "L'Île-Rousse séduit par son équilibre unique : une plage de sable fin en plein cœur de ville, un patrimoine lié à Pascal Paoli, des couchers de soleil inoubliables sur les roches rouges et un accès facile à toute la beauté de la Balagne.";
+export const ileRousseGuide: TownGuide = {
+  name: "L'Île-Rousse",
+  subtitle: "Lisula, joyau de la Balagne en Haute-Corse",
+  heroImage: "/images/corse/ile-rousse-phare-tramonto.jpg",
+  heroPosition: "65% 50%",
+  coordinates: { lat: 42.6355, lng: 8.9374 },
+  intro: [
+    "L'Île-Rousse (Lisula en corse) est une charmante station balnéaire de la côte nord-ouest de la Corse, à environ 25 km de Calvi et 68 km de Bastia. Petite cité d'environ 3 000 à 3 200 habitants sur seulement 2,5 km², elle offre une atmosphère élégante et détendue, entre douceur de vivre méditerranéenne et authenticité corse. Elle est labellisée « Petite Cité de Caractère ».",
+  ],
+  sections,
+  conclusion:
+    "L'Île-Rousse séduit par son équilibre unique : une plage de sable fin en plein cœur de ville, un patrimoine lié à Pascal Paoli, des couchers de soleil inoubliables sur les roches rouges et un accès facile à toute la beauté de la Balagne.",
+  stay: {
+    locationSlug: "isula-rossa-bellavista",
+    note: "Le centre-ville, la plage et le port sont à 10 minutes à pied.",
+    cta: "Découvrir l'appartement avec jacuzzi à L'Île-Rousse",
+  },
+};

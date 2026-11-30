@@ -30,7 +30,7 @@ export const imageAlts: Record<string, string> = {
   "/images/villa-mare/salle-de-jeux-2.jpg": `Salle de jeux, autre vue — ${TIGNOSO}`,
   "/images/villa-mare/corner-sport.jpg": `Coin sport de la villa — ${TIGNOSO}`,
   "/images/villa-mare/piscine-1.jpg": `Piscine chauffée à débordement avec vue mer — ${TIGNOSO}`,
-  "/images/villa-mare/piscine-2.jpg": `Piscine à débordement de la villa, autre vue — ${TIGNOSO}`,
+  "/images/villa-mare/piscine-2.jpg": `Piscine à débordement au coucher du soleil — ${TIGNOSO}`,
   "/images/villa-mare/terrain-badminton.jpg": `Terrain de badminton de la propriété — ${TIGNOSO}`,
   "/images/villa-mare/terrain-de-petanque.jpg": `Espace pétanque de la propriété — ${TIGNOSO}`,
   "/images/villa-mare/salon-marocain-le-soir.jpg": `Salon marocain le soir — ${TIGNOSO}`,

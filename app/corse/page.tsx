@@ -62,9 +62,15 @@ export default function CorsePage() {
         <p className="text-lg leading-relaxed text-dusk-700">{regionIntro.text}</p>
         <Link
           href="/corse/ile-rousse"
-          className="mt-6 inline-block text-sm font-medium text-dusk-900 underline decoration-terracotta decoration-2 underline-offset-4 hover:text-terracotta"
+          className="mt-6 block text-sm font-medium text-dusk-900 underline decoration-terracotta decoration-2 underline-offset-4 hover:text-terracotta"
         >
           Notre guide complet de L&apos;Île-Rousse : histoire, plages et que faire →
+        </Link>
+        <Link
+          href="/corse/monticello"
+          className="mt-3 block text-sm font-medium text-dusk-900 underline decoration-terracotta decoration-2 underline-offset-4 hover:text-terracotta"
+        >
+          Notre guide de Monticello : village perché, patrimoine et parc de Saleccia →
         </Link>
       </div>
 

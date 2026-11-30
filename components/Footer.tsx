@@ -21,6 +21,7 @@ export function Footer() {
              <li><Link href="/locations/isula-rossa-bellavista" className="hover:text-stone-200">IsulaRossa Bellavista</Link></li>
               <li><Link href="/corse" className="hover:text-stone-200">Découvrir la Balagne</Link></li>
               <li><Link href="/corse/ile-rousse" className="hover:text-stone-200">Guide de L&apos;Île-Rousse</Link></li>
+              <li><Link href="/corse/monticello" className="hover:text-stone-200">Guide de Monticello</Link></li>
               <li><Link href="/galerie" className="hover:text-stone-200">Galerie photo</Link></li>
             </ul>
           </nav>

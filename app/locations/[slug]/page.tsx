@@ -10,6 +10,18 @@ import { getImageAlt } from "@/config/imageAlts";
 import { AvailabilityCalendar } from "@/components/AvailabilityCalendar";
 import { LocationMap } from "@/components/LocationMap";
 
+// Guide de ville associé à chaque village (lien affiché sous « À proximité »)
+const townGuides: Record<string, { href: string; label: string }> = {
+  "L'Île-Rousse": {
+    href: "/corse/ile-rousse",
+    label: "Que faire à L'Île-Rousse ? Notre guide de la ville et de ses plages",
+  },
+  Monticello: {
+    href: "/corse/monticello",
+    label: "Que faire à Monticello ? Notre guide du village et de ses environs",
+  },
+};
+
 export function generateStaticParams() {
   return locations.map((l) => ({ slug: l.slug }));
 }
@@ -250,12 +262,12 @@ export default async function LocationPage({
               >
                 Plages, villages perchés et randonnées : notre guide de la Balagne →
               </Link>
-              {location.village === "L'Île-Rousse" && (
+              {townGuides[location.village] && (
                 <Link
-                  href="/corse/ile-rousse"
+                  href={townGuides[location.village].href}
                   className="mt-3 block text-sm font-medium text-dusk-900 underline decoration-terracotta decoration-2 underline-offset-4 hover:text-terracotta"
                 >
-                  Que faire à L&apos;Île-Rousse ? Notre guide de la ville et de ses plages →
+                  {townGuides[location.village].label} →
                 </Link>
               )}
             </div>
