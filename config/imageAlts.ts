@@ -56,7 +56,7 @@ export const imageAlts: Record<string, string> = {
   "/images/corse/plage-1.jpg": "Plage de sable fin aux eaux turquoise en Balagne",
   "/images/corse/plage-2.jpg": "Bord de mer en Balagne, côte nord-ouest de la Corse",
   "/images/corse/plage-3.jpg": "Plage de sable blanc et eaux turquoise en Balagne",
-  "/images/corse/ile-rousse-plage-nuit.jpg": "Plage de L'Île-Rousse de nuit",
+  "/images/corse/ile-rousse-plage-nuit.jpg": "Plage et front de mer de L'Île-Rousse à la tombée de la nuit",
   "/images/corse/village-1.jpg": "Village perché de la Balagne",
   "/images/corse/village-2.jpg": "Ruelles et maisons en pierre d'un village de Balagne",
   "/images/corse/village-3.jpg": "Village de Balagne dominant la mer",

@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 import type { Metadata } from "next";
 import { pageMetadata } from "@/lib/seo";
 import { regionIntro, regionSections } from "@/config/region";
@@ -59,6 +60,12 @@ export default function CorsePage() {
 
       <div className="mx-auto max-w-3xl px-6 py-16">
         <p className="text-lg leading-relaxed text-dusk-700">{regionIntro.text}</p>
+        <Link
+          href="/corse/ile-rousse"
+          className="mt-6 inline-block text-sm font-medium text-dusk-900 underline decoration-terracotta decoration-2 underline-offset-4 hover:text-terracotta"
+        >
+          Notre guide complet de L&apos;Île-Rousse : histoire, plages et que faire →
+        </Link>
       </div>
 
       {regionSections.map((section, i) => (

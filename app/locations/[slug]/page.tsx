@@ -250,6 +250,14 @@ export default async function LocationPage({
               >
                 Plages, villages perchés et randonnées : notre guide de la Balagne →
               </Link>
+              {location.village === "L'Île-Rousse" && (
+                <Link
+                  href="/corse/ile-rousse"
+                  className="mt-3 block text-sm font-medium text-dusk-900 underline decoration-terracotta decoration-2 underline-offset-4 hover:text-terracotta"
+                >
+                  Que faire à L&apos;Île-Rousse ? Notre guide de la ville et de ses plages →
+                </Link>
+              )}
             </div>
 
             {/* Carte */}
