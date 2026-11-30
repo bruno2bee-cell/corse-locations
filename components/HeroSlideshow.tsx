@@ -3,10 +3,13 @@
 import Image from "next/image";
 import { useEffect, useState } from "react";
 
-const slides = [
+// `position` : partie de la photo à garder visible quand l'écran la recadre
+// (sur mobile notamment). Par défaut : le centre.
+const slides: { src: string; alt: string; position?: string }[] = [
   {
-    src: "/images/corse/hero.jpg",
-    alt: "Crique aux eaux turquoise et rochers de granit en Corse",
+    src: "/images/corse/ile-rousse-phare-tramonto.jpg",
+    alt: "Phare de la Pietra au coucher du soleil, L'Île-Rousse",
+    position: "65% 50%",
   },
   {
     src: "/images/villa-mare/cover.jpg",
@@ -37,6 +40,7 @@ export function HeroSlideshow() {
       priority
       sizes="100vw"
       className="object-cover opacity-70 animate-hero-zoom"
+      style={{ objectPosition: slides[index].position ?? "center" }}
     />
   );
 }
