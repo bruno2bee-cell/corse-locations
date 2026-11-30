@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { Metadata } from "next";
 import { CoastlineTrace } from "@/components/CoastlineTrace";
 import { ContactForm } from "./ContactForm";
@@ -26,12 +27,12 @@ export default function ContactPage() {
           <p className="mt-4 text-xs text-dusk-500">
             Vos données sont utilisées uniquement pour répondre à votre
             demande. En savoir plus :{" "}
-            <a
+            <Link
               href="/confidentialite"
               className="underline decoration-terracotta decoration-2 underline-offset-2 hover:text-terracotta"
             >
               Politique de confidentialité
-            </a>
+            </Link>
             .
           </p>
         </div>

@@ -179,6 +179,12 @@ export default async function LocationPage({
   <div className="mt-5">
     <Gallery images={location.gallery} alt={location.name} />
   </div>
+  <Link
+    href="/galerie"
+    className="mt-5 inline-block text-sm font-medium text-dusk-900 underline decoration-terracotta decoration-2 underline-offset-4 hover:text-terracotta"
+  >
+    Voir la galerie photo de nos deux locations et de la Balagne →
+  </Link>
 </div>
 
             {/* À proximité */}
@@ -197,6 +203,12 @@ export default async function LocationPage({
                   </li>
                 ))}
               </ul>
+              <Link
+                href="/corse"
+                className="mt-5 inline-block text-sm font-medium text-dusk-900 underline decoration-terracotta decoration-2 underline-offset-4 hover:text-terracotta"
+              >
+                Plages, villages perchés et randonnées : notre guide de la Balagne →
+              </Link>
             </div>
 
             {/* Carte */}
@@ -228,6 +240,16 @@ export default async function LocationPage({
                 Voir aussi sur Booking.com
               </a>
             )}
+            <p className="mt-6 text-sm text-dusk-700">
+              Une question sur {location.name} ou envie de réserver en direct ?{" "}
+              <Link
+                href="/contact"
+                className="font-medium text-dusk-900 underline decoration-terracotta decoration-2 underline-offset-4 hover:text-terracotta"
+              >
+                Contactez-nous pour votre séjour à {location.village}
+              </Link>
+              .
+            </p>
           </aside>
         </div>
 
