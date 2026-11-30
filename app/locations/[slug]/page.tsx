@@ -116,12 +116,28 @@ export default async function LocationPage({
     ],
   };
 
+  const faqJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: location.faq.map((item) => ({
+      "@type": "Question",
+      name: item.question,
+      acceptedAnswer: { "@type": "Answer", text: item.answer },
+    })),
+  };
+
   return (
     <>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
+      {location.faq.length > 0 && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
+        />
+      )}
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
@@ -247,6 +263,21 @@ export default async function LocationPage({
                 />
               </div>
             </div>
+
+            {/* Questions fréquentes */}
+            {location.faq.length > 0 && (
+              <div className="mt-12">
+                <h2 className="font-display text-2xl text-dusk-900">Questions fréquentes</h2>
+                <dl className="mt-5 space-y-4">
+                  {location.faq.map((item) => (
+                    <div key={item.question} className="border-b border-dusk-700/10 pb-4">
+                      <dt className="font-medium text-dusk-900">{item.question}</dt>
+                      <dd className="mt-1 text-sm leading-relaxed text-dusk-700">{item.answer}</dd>
+                    </div>
+                  ))}
+                </dl>
+              </div>
+            )}
           </div>
 
           {/* Colonne calendrier / réservation, collante sur desktop */}

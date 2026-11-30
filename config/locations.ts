@@ -53,6 +53,11 @@ export interface PointOfInterest {
   description: string;
 }
  
+export interface FaqItem {
+  question: string;
+  answer: string;
+}
+ 
 export interface Location {
   slug: string; // utilisé dans l'URL : /locations/casa-tignoso
   name: string;
@@ -74,6 +79,8 @@ logo: string;
 logoClair: string;
   gallery: string[]; // chemins vers /public/images/...
   nearby: PointOfInterest[];
+  // Questions fréquentes affichées en bas de la page de la location
+  faq: FaqItem[];
   externalLinks: {
     airbnb?: string;
     booking?: string;
@@ -150,8 +157,36 @@ logoClair: "/images/villa-mare/logo-tignoso-clair.png",
       {
         name: "Centre de Monticello",
         category: "village",
-        distanceKm: 0.9,
-       description: "Un village typique de Balagne avec sa boulangerie, sa supérette et ses ruelles pittoresques, à deux pas de la villa.",
+        distanceKm: 1,
+        description: "Un village typique de Balagne avec ses ruelles pittoresques, ses commerces et ses restaurants.",
+      },
+      {
+        name: "Supérette et boulangerie",
+        category: "commerce",
+        distanceKm: 0.25,
+        description: "Pour les courses du quotidien et le pain frais, à deux pas de la villa.",
+      },
+    ],
+    faq: [
+      {
+        question: "La piscine est-elle chauffée ?",
+        answer: "Oui, la piscine à débordement de Casa Tignoso est chauffée d'avril à novembre.",
+      },
+      {
+        question: "À quelle distance se trouve la plage ?",
+        answer: "La plage la plus proche est à 400 mètres de la villa, accessible à pied.",
+      },
+      {
+        question: "Y a-t-il des commerces à proximité ?",
+        answer: "Une supérette et une boulangerie se trouvent à 250 mètres. Le centre de Monticello est à 1 km.",
+      },
+      {
+        question: "Combien de personnes peut accueillir la villa ?",
+        answer: "Jusqu'à 8 voyageurs, dans 4 chambres avec lit double, chacune dotée de sa salle de bain privative.",
+      },
+      {
+        question: "Peut-on se garer sur place ?",
+        answer: "Oui, la villa dispose de 4 places de parking privatives, dont une équipée d'une borne de recharge pour véhicule électrique.",
       },
     ],
     externalLinks: {
@@ -180,7 +215,7 @@ logoClair: "/images/villa-mare/logo-tignoso-clair.png",
     name: "IsulaRossa Bellavista",
     tagline: "Penthouse avec jacuzzi et vue panoramique, à L'Île-Rousse",
     metaDescription:
-      "Appartement à louer à L'Île-Rousse avec jacuzzi privatif et terrasse de 100 m² vue mer : penthouse de 2023, 3 chambres, 6 voyageurs, plage à 500 m.",
+      "Appartement à louer à L'Île-Rousse avec jacuzzi privatif et terrasse de 100 m² vue mer : penthouse de 2023, 3 chambres, 6 voyageurs, plage à 800 m.",
     shortDescription:
       "Penthouse récent (2023) de 128 m² avec 100 m² de terrasse et jacuzzi, vue panoramique sur L'Île-Rousse, les Agriates et le Cap Corse.",
     longDescription: [
@@ -223,14 +258,38 @@ logoClair: "/images/casa-monte/logo-bellavista-clair.png",
       {
         name: "Centre-ville et port de L'Île-Rousse",
         category: "village",
-        distanceKm: 0.5,
-       description: "Le cœur animé de L'Île-Rousse avec son port, ses commerces, ses restaurants et son marché couvert, à quelques pas de l'appartement.",
+        distanceKm: 0.8,
+        description: "Le cœur animé de L'Île-Rousse avec son port, ses commerces, ses restaurants et son marché couvert, à 10 minutes à pied de l'appartement.",
       },
       {
         name: "Plage la plus proche",
         category: "plage",
+        distanceKm: 0.8,
+        description: "Une plage de sable fin aux eaux cristallines, à 10 minutes à pied.",
+      },
+      {
+        name: "Centre commercial Leclerc",
+        category: "commerce",
         distanceKm: 0.5,
-        description: "Une plage de sable fin aux eaux cristallines, accessible à pied en quelques minutes.",
+        description: "Pour faire toutes vos courses à proximité de l'appartement.",
+      },
+    ],
+    faq: [
+      {
+        question: "Le jacuzzi est-il privatif ?",
+        answer: "Oui, le jacuzzi est privatif et chauffé toute l'année. Il se trouve sur la terrasse de 100 m² avec vue mer.",
+      },
+      {
+        question: "À quelle distance se trouvent la plage et le centre-ville ?",
+        answer: "Le centre-ville, la plage et le port de L'Île-Rousse sont à environ 800 mètres, soit 10 minutes à pied.",
+      },
+      {
+        question: "Y a-t-il des commerces à proximité ?",
+        answer: "Oui, un centre commercial Leclerc se trouve à 500 mètres de l'appartement.",
+      },
+      {
+        question: "Combien de personnes peut accueillir l'appartement ?",
+        answer: "Jusqu'à 6 voyageurs, dans 3 chambres disposant chacune de sa propre terrasse privée, avec 2 salles de bain.",
       },
     ],
     externalLinks: {
