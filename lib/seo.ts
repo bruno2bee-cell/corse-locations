@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { getImageAlt } from "@/config/imageAlts";
 
 // Réglages communs à toutes les pages pour les aperçus de partage
 // (Facebook, WhatsApp, LinkedIn, X...). Next.js remplace entièrement le bloc
@@ -35,7 +36,7 @@ export function pageMetadata({
       title,
       description,
       url: path,
-      images: [image],
+      images: [{ url: image, alt: getImageAlt(image, title) }],
     },
   };
 }
