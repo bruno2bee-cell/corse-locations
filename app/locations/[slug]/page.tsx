@@ -119,6 +119,7 @@ export default async function LocationPage({
       alt={`Logo ${location.name}`}
       width={400}
       height={260}
+      sizes="160px"
       className="w-full h-auto rounded-lg shadow-lg"
     />
   </div>
@@ -172,6 +173,7 @@ export default async function LocationPage({
       alt={`Logo ${location.name}`}
       width={200}
       height={130}
+      sizes="112px"
       className="w-24 h-auto sm:w-28"
     />
     <h2 className="font-display text-2xl text-dusk-900">Photos</h2>

@@ -87,7 +87,11 @@ export default function CorsePage() {
                       src={src}
                       alt={getImageAlt(src, `${section.title} — photo ${idx + 1}`)}
                       fill
-                      sizes="(max-width: 1024px) 100vw, 50vw"
+                      sizes={
+                        idx === 0
+                          ? "(max-width: 1024px) 100vw, 576px"
+                          : "(max-width: 1024px) 50vw, 288px"
+                      }
                       className="object-cover"
                     />
                   </div>

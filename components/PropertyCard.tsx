@@ -16,7 +16,7 @@ export function PropertyCard({ location, priority = false }: { location: Locatio
           alt={getImageAlt(location.coverImage, location.name)}
           fill
           priority={priority}
-          sizes="(max-width: 768px) 100vw, 50vw"
+          sizes="(max-width: 768px) 100vw, 576px"
           className="object-cover transition-transform duration-700 group-hover:scale-105"
         />
         <span className="absolute left-4 top-4 rounded-full bg-whitewash/90 px-3 py-1 font-mono text-xs text-dusk-700">

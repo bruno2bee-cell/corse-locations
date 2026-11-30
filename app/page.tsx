@@ -116,8 +116,8 @@ Une villa et un appartement, un même art de vivre corse.
           </p>
         </div>
         <div className="mt-12 grid gap-8 md:grid-cols-2">
-          {locations.map((location, i) => (
-            <PropertyCard key={location.slug} location={location} priority={i === 0} />
+          {locations.map((location) => (
+            <PropertyCard key={location.slug} location={location} />
           ))}
         </div>
       </section>
@@ -177,10 +177,10 @@ qui dominent la mer.
           </div>
           <div className="grid grid-cols-2 gap-4">
             <div className="relative aspect-[3/4] overflow-hidden rounded-2xl">
-              <Image src="/images/corse/village-1.jpg" alt="Village perché de la Balagne" fill sizes="25vw" className="object-cover" />
+              <Image src="/images/corse/village-1.jpg" alt="Village perché de la Balagne" fill sizes="(max-width: 1024px) 50vw, 288px" className="object-cover" />
             </div>
             <div className="relative mt-8 aspect-[3/4] overflow-hidden rounded-2xl">
-              <Image src="/images/corse/plage-1.jpg" alt="Plage de la Balagne" fill sizes="25vw" className="object-cover" />
+              <Image src="/images/corse/plage-1.jpg" alt="Plage de la Balagne" fill sizes="(max-width: 1024px) 50vw, 288px" className="object-cover" />
             </div>
           </div>
         </div>

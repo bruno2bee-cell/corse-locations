@@ -51,7 +51,7 @@ export function Gallery({ images, alt }: { images: string[]; alt: string }) {
               src={src}
               alt={getImageAlt(src, `${alt} — photo ${i + 1}`)}
               fill
-              sizes="(max-width: 640px) 50vw, 33vw"
+              sizes="(max-width: 640px) 50vw, (max-width: 1152px) 33vw, 384px"
               className="object-cover transition-transform duration-500 group-hover:scale-105"
             />
           </button>
@@ -88,7 +88,7 @@ export function Gallery({ images, alt }: { images: string[]; alt: string }) {
               src={images[openIndex]}
               alt={getImageAlt(images[openIndex], `${alt} — photo ${openIndex + 1}`)}
               fill
-              sizes="90vw"
+              sizes="(max-width: 896px) 100vw, 896px"
               className="object-contain"
               priority
             />
