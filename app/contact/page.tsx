@@ -4,7 +4,8 @@ import { ContactForm } from "./ContactForm";
 
 export const metadata: Metadata = {
   title: "Contact",
-  description: "Une question sur nos locations en Balagne ? Écrivez-nous.",
+  description:
+    "Contactez-nous pour louer la villa avec piscine de Monticello ou l'appartement avec jacuzzi de L'Île-Rousse : disponibilités, tarifs, réservation directe.",
 };
 
 export default function ContactPage() {

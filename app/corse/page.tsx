@@ -6,7 +6,7 @@ import { getImageAlt } from "@/config/imageAlts";
 export const metadata: Metadata = {
   title: "Découvrir la Balagne",
   description:
-    "Plages, villages perchés, randonnées et gastronomie : le guide de la Balagne, en Corse.",
+    "Guide de la Balagne autour de L'Île-Rousse, Monticello et Calvi : plages, villages perchés, randonnées, gastronomie et patrimoine de Haute-Corse.",
 };
 
 export default function CorsePage() {

@@ -3,7 +3,8 @@ import { GalleryFiltered } from "./GalleryFiltered";
 
 export const metadata: Metadata = {
   title: "Galerie photo",
-  description: "Nos deux locations et les plus beaux paysages de la Balagne en images.",
+  description:
+    "Photos de la villa avec piscine chauffée à Monticello, de l'appartement avec jacuzzi et terrasse à L'Île-Rousse, et des paysages de Balagne.",
 };
 
 export default function GaleriePage() {

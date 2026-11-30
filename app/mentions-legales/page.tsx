@@ -1,6 +1,10 @@
 import type { Metadata } from "next";
 
-export const metadata: Metadata = { title: "Mentions légales" };
+export const metadata: Metadata = {
+  title: "Mentions légales",
+  description:
+    "Mentions légales de tignoso.com : éditeur du site, directeur de la publication, hébergement, propriété intellectuelle et données personnelles.",
+};
 
 export default function MentionsLegalesPage() {
   return (

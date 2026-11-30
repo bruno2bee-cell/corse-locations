@@ -26,7 +26,7 @@ export async function generateMetadata({
       ? "Villa avec piscine"
       : "Appartement jacuzzi & terrasse";
   const title = `${location.name} — ${highlight}, ${location.village}`;
-  const description = `${location.shortDescription} ${location.bedrooms} chambres, ${location.bathrooms} salles de bain, ${location.surfaceM2} m². ${location.priceIndication}.`;
+  const description = location.metaDescription;
   return {
     title: { absolute: title },
     description,

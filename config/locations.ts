@@ -58,6 +58,9 @@ export interface Location {
   name: string;
   tagline: string;
   shortDescription: string; // affichée sur la page d'accueil
+  // Texte affiché par Google sous le titre de la page (idéalement 140-160 caractères) :
+  // ville + équipement phare.
+  metaDescription: string;
   longDescription: string[]; // paragraphes affichés sur la page dédiée
   village: string; // ex: "Sant'Antonino"
   capacity: number;
@@ -86,6 +89,8 @@ export const locations: Location[] = [
     slug: "casa-tignoso",
     name: "Casa Tignoso",
     tagline: "Villa calme avec vue mer, à deux pas des plages de Monticello",
+    metaDescription:
+      "Villa à louer à Monticello avec piscine chauffée et vue mer : 4 chambres et 4 salles de bain, 8 voyageurs, climatisée, plage à 400 m. Balagne, Corse.",
     shortDescription:
       "Villa avec piscine à débordement et vue sur la baie, à quelques minutes à pied des plages et du centre de Monticello.",
    longDescription: [
@@ -174,6 +179,8 @@ logoClair: "/images/villa-mare/logo-tignoso-clair.png",
     slug: "isula-rossa-bellavista",
     name: "IsulaRossa Bellavista",
     tagline: "Penthouse avec jacuzzi et vue panoramique, à L'Île-Rousse",
+    metaDescription:
+      "Appartement à louer à L'Île-Rousse avec jacuzzi privatif et terrasse de 100 m² vue mer : penthouse de 2023, 3 chambres, 6 voyageurs, plage à 500 m.",
     shortDescription:
       "Penthouse récent (2023) de 128 m² avec 100 m² de terrasse et jacuzzi, vue panoramique sur L'Île-Rousse, les Agriates et le Cap Corse.",
     longDescription: [
