@@ -19,6 +19,10 @@ const slides: { src: string; alt: string; position?: string }[] = [
     src: "/images/casa-monte/cover.jpg",
     alt: "IsulaRossa Bellavista, penthouse avec vue panoramique à L'Île-Rousse",
   },
+  {
+    src: "/images/corse/hero.jpg",
+    alt: "Crique aux eaux turquoise et rochers de granit en Corse",
+  },
 ];
 
 export function HeroSlideshow() {

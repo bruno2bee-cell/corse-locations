@@ -29,6 +29,7 @@ export const regionSections: RegionSection[] = [
   "/images/corse/plage-2.jpg",
   "/images/corse/plage-3.jpg",
   "/images/corse/ile-rousse-plage-nuit.jpg",
+  "/images/corse/hero.jpg",
 ],
     highlights: [
      { name: "Plage de l'Ostriconi", note: "Un cadre sauvage entre dunes et embouchure de rivière, à l'extrémité de la Balagne" },
