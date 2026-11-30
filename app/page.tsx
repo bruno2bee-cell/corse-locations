@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import { Compass, Leaf, MapPinned, Waves } from "lucide-react";
 import { locations } from "@/config/locations";
 import { regionSections } from "@/config/region";
@@ -9,8 +10,12 @@ import { CoastlineTrace } from "@/components/CoastlineTrace";
 import { HeroSlideshow } from "@/components/HeroSlideshow";
 export const metadata: Metadata = {
   title: "Tignoso — Locations de vacances en Balagne, Corse",
-  description:
-    "Locations de vacances en Balagne : villa avec piscine chauffée à Monticello et appartement avec jacuzzi et terrasse vue mer à L'Île-Rousse.",
+  ...pageMetadata({
+    title: "Tignoso — Locations de vacances en Balagne, Corse",
+    description:
+      "Locations de vacances en Balagne : villa avec piscine chauffée à Monticello et appartement avec jacuzzi et terrasse vue mer à L'Île-Rousse.",
+    path: "/",
+  }),
 };
 const strengths = [
   {

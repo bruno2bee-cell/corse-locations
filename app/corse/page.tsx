@@ -1,12 +1,18 @@
 import Image from "next/image";
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import { regionIntro, regionSections } from "@/config/region";
 import { getImageAlt } from "@/config/imageAlts";
 
 export const metadata: Metadata = {
   title: "Découvrir la Balagne",
-  description:
-    "Guide de la Balagne autour de L'Île-Rousse, Monticello et Calvi : plages, villages perchés, randonnées, gastronomie et patrimoine de Haute-Corse.",
+  ...pageMetadata({
+    title: "Découvrir la Balagne — Tignoso",
+    description:
+      "Guide de la Balagne autour de L'Île-Rousse, Monticello et Calvi : plages, villages perchés, randonnées, gastronomie et patrimoine de Haute-Corse.",
+    path: "/corse",
+    image: "/images/corse/hero-region.jpg",
+  }),
 };
 
 export default function CorsePage() {

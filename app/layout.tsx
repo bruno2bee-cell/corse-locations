@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Fraunces, Inter, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
+import { defaultOgImage, siteOpenGraph } from "@/lib/seo";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 
@@ -32,12 +33,10 @@ export const metadata: Metadata = {
   description:
     "Deux locations de charme en Balagne, entre mer et villages perchés. Photos, disponibilités en temps réel et guide de la région.",
   openGraph: {
-    type: "website",
-    locale: "fr_FR",
-    siteName: "Tignoso",
+    ...siteOpenGraph,
     title: "Tignoso — Locations saisonnières en Corse",
     description: "Deux locations de charme en Balagne, entre mer et villages perchés.",
-    images: ["/images/corse/og-cover.jpg"],
+    images: [defaultOgImage],
   },
   twitter: {
     card: "summary_large_image",

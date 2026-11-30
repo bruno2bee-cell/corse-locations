@@ -1,10 +1,16 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import { GalleryFiltered } from "./GalleryFiltered";
 
 export const metadata: Metadata = {
   title: "Galerie photo",
-  description:
-    "Photos de la villa avec piscine chauffée à Monticello, de l'appartement avec jacuzzi et terrasse à L'Île-Rousse, et des paysages de Balagne.",
+  ...pageMetadata({
+    title: "Galerie photo — Tignoso",
+    description:
+      "Photos de la villa avec piscine chauffée à Monticello, de l'appartement avec jacuzzi et terrasse à L'Île-Rousse, et des paysages de Balagne.",
+    path: "/galerie",
+    image: "/images/villa-mare/piscine-1.jpg",
+  }),
 };
 
 export default function GaleriePage() {

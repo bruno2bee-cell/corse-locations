@@ -1,9 +1,14 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = {
   title: "Politique de confidentialité",
-  description:
-    "Politique de confidentialité de tignoso.com : données collectées, finalités, destinataires, durée de conservation, vos droits et cookies.",
+  ...pageMetadata({
+    title: "Politique de confidentialité — Tignoso",
+    description:
+      "Politique de confidentialité de tignoso.com : données collectées, finalités, destinataires, durée de conservation, vos droits et cookies.",
+    path: "/confidentialite",
+  }),
 };
 
 export default function ConfidentialitePage() {

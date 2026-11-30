@@ -1,12 +1,17 @@
 import Link from "next/link";
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import { CoastlineTrace } from "@/components/CoastlineTrace";
 import { ContactForm } from "./ContactForm";
 
 export const metadata: Metadata = {
   title: "Contact",
-  description:
-    "Contactez-nous pour louer la villa avec piscine de Monticello ou l'appartement avec jacuzzi de L'Île-Rousse : disponibilités, tarifs, réservation directe.",
+  ...pageMetadata({
+    title: "Contact — Tignoso",
+    description:
+      "Contactez-nous pour louer la villa avec piscine de Monticello ou l'appartement avec jacuzzi de L'Île-Rousse : disponibilités, tarifs, réservation directe.",
+    path: "/contact",
+  }),
 };
 
 export default function ContactPage() {

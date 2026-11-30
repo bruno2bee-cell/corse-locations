@@ -1,9 +1,14 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = {
   title: "Mentions légales",
-  description:
-    "Mentions légales de tignoso.com : éditeur du site, directeur de la publication, hébergement, propriété intellectuelle et données personnelles.",
+  ...pageMetadata({
+    title: "Mentions légales — Tignoso",
+    description:
+      "Mentions légales de tignoso.com : éditeur du site, directeur de la publication, hébergement, propriété intellectuelle et données personnelles.",
+    path: "/mentions-legales",
+  }),
 };
 
 export default function MentionsLegalesPage() {

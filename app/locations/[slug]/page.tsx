@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import { Bath, Bed, Maximize, MapPin, Users } from "lucide-react";
 import { amenityLabels, locations, getLocationBySlug } from "@/config/locations";
 import { Gallery } from "@/components/Gallery";
@@ -29,13 +30,12 @@ export async function generateMetadata({
   const description = location.metaDescription;
   return {
     title: { absolute: title },
-    description,
-    openGraph: {
+    ...pageMetadata({
       title,
       description,
-      images: [location.coverImage],
-      type: "website",
-    },
+      path: `/locations/${location.slug}`,
+      image: location.coverImage,
+    }),
   };
 }
 
