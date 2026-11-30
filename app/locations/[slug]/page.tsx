@@ -97,11 +97,34 @@ export default async function LocationPage({
     }),
   };
 
+  const breadcrumbJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      {
+        "@type": "ListItem",
+        position: 1,
+        name: "Accueil",
+        item: "https://www.tignoso.com",
+      },
+      {
+        "@type": "ListItem",
+        position: 2,
+        name: location.name,
+        item: `https://www.tignoso.com/locations/${location.slug}`,
+      },
+    ],
+  };
+
   return (
     <>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
       />
       <section className="relative flex h-[60vh] items-end overflow-hidden bg-dusk-900">
         <Image
