@@ -10,7 +10,7 @@ const slides = [
   },
   {
     src: "/images/villa-mare/cover.jpg",
-    alt: "Casa Tignoso, villa avec piscine à Monticello",
+    alt: "Casa Tignoso, villa avec piscine chauffée à débordement et vue mer à Monticello",
   },
   {
     src: "/images/casa-monte/cover.jpg",

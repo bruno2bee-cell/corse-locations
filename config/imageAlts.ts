@@ -12,8 +12,8 @@ const TIGNOSO = "Casa Tignoso, Monticello";
 const BELLAVISTA = "IsulaRossa Bellavista, L'Île-Rousse";
 
 export const imageAlts: Record<string, string> = {
-  // --- Casa Tignoso (villa avec piscine chauffée, Monticello) ---
-  "/images/villa-mare/cover.jpg": `Villa avec piscine chauffée et vue mer — ${TIGNOSO}`,
+  // --- Casa Tignoso (villa avec piscine chauffée à débordement, vue mer, Monticello) ---
+  "/images/villa-mare/cover.jpg": `Villa avec piscine chauffée à débordement et vue mer — ${TIGNOSO}`,
   "/images/villa-mare/salon.jpg": `Salon climatisé de la villa — ${TIGNOSO}`,
   "/images/villa-mare/terrasse.jpg": `Grande terrasse ensoleillée de la villa — ${TIGNOSO}`,
   "/images/villa-mare/vue-mer.jpg": `Vue mer depuis la villa — ${TIGNOSO}`,
@@ -29,8 +29,8 @@ export const imageAlts: Record<string, string> = {
   "/images/villa-mare/salle-de-jeux-1.jpg": `Salle de jeux de la villa — ${TIGNOSO}`,
   "/images/villa-mare/salle-de-jeux-2.jpg": `Salle de jeux, autre vue — ${TIGNOSO}`,
   "/images/villa-mare/corner-sport.jpg": `Coin sport de la villa — ${TIGNOSO}`,
-  "/images/villa-mare/piscine-1.jpg": `Piscine chauffée avec vue mer — ${TIGNOSO}`,
-  "/images/villa-mare/piscine-2.jpg": `Piscine chauffée de la villa, autre vue — ${TIGNOSO}`,
+  "/images/villa-mare/piscine-1.jpg": `Piscine chauffée à débordement avec vue mer — ${TIGNOSO}`,
+  "/images/villa-mare/piscine-2.jpg": `Piscine à débordement de la villa, autre vue — ${TIGNOSO}`,
   "/images/villa-mare/terrain-badminton.jpg": `Terrain de badminton de la propriété — ${TIGNOSO}`,
   "/images/villa-mare/terrain-de-petanque.jpg": `Espace pétanque de la propriété — ${TIGNOSO}`,
   "/images/villa-mare/salon-marocain-le-soir.jpg": `Salon marocain le soir — ${TIGNOSO}`,

@@ -90,12 +90,12 @@ export const locations: Location[] = [
     name: "Casa Tignoso",
     tagline: "Villa calme avec vue mer, à deux pas des plages de Monticello",
     metaDescription:
-      "Villa à louer à Monticello avec piscine chauffée et vue mer : 4 chambres et 4 salles de bain, 8 voyageurs, climatisée, plage à 400 m. Balagne, Corse.",
+      "Villa à louer à Monticello avec piscine chauffée à débordement et vue mer : 4 chambres et 4 salles de bain, 8 voyageurs, plage à 400 m. Balagne, Corse.",
     shortDescription:
-      "Villa avec piscine à débordement et vue sur la baie, à quelques minutes à pied des plages et du centre de Monticello.",
+      "Villa avec piscine chauffée à débordement et vue sur la baie, à quelques minutes à pied des plages et du centre de Monticello.",
    longDescription: [
         "Bienvenue à Casa Tignoso, une demeure paisible et entièrement climatisée, idéalement située à Monticello. Nichée dans un cadre verdoyant et reposant, cette villa offre une vue mer apaisante et tout le confort nécessaire pour des vacances inoubliables en famille ou entre amis.",
-        "La villa dispose de 4 chambres spacieuses, toutes équipées de lits doubles et chacune dotée de sa salle de bain privative. Vous profiterez d'une grande terrasse ensoleillée et d'une piscine chauffée, parfaite pour se détendre à toute heure de la journée.",
+        "La villa dispose de 4 chambres spacieuses, toutes équipées de lits doubles et chacune dotée de sa salle de bain privative. Vous profiterez d'une grande terrasse ensoleillée et d'une piscine chauffée à débordement avec vue sur la mer, parfaite pour se détendre à toute heure de la journée.",
         "Pour les moments de détente et de jeux, la propriété propose également une salle de jeux, un terrain de badminton et un espace pétanque. Les familles avec jeunes enfants seront particulièrement bien accueillies : lits parapluie, poussettes et chaise haute sont mis à disposition.",
         "La villa dispose de 4 places de parking privatives, dont une équipée d'une borne de recharge pour véhicule électrique. Boulangerie, supérette, centre-ville et plages sont accessibles en quelques minutes.",
       ],
