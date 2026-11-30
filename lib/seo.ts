@@ -14,7 +14,7 @@ export const siteOpenGraph = {
 export const defaultOgImage = "/images/corse/og-cover.jpg";
 
 /**
- * Métadonnées d'une page : title, meta description et aperçu de partage
+ * Métadonnées d'une page : meta description, URL canonique et aperçu de partage
  * (Open Graph) avec le même titre, la même description et l'URL de la page.
  * `title` est le titre complet tel qu'il doit apparaître dans l'aperçu.
  */
@@ -28,9 +28,12 @@ export function pageMetadata({
   description: string;
   path: string;
   image?: string;
-}): Pick<Metadata, "description" | "openGraph"> {
+}): Pick<Metadata, "description" | "openGraph" | "alternates"> {
   return {
     description,
+    // Adresse officielle de la page : évite que Google la voie en double
+    // (ex : lien partagé avec ?fbclid=..., ancien domaine, etc.).
+    alternates: { canonical: path },
     openGraph: {
       ...siteOpenGraph,
       title,
