@@ -11,7 +11,7 @@ const sections: TownGuide["sections"] = [
     title: "Ambiance et identité",
     paragraphs: [
       "Monticello incarne la douceur de vivre balanine : ruelles pavées, maisons en pierre aux volets colorés, passages voûtés, place ombragée et oliveraies centenaires. Il est souvent décrit comme un « petit paradis » ou un « nid d'aigle » surplombant la mer d'un bleu azur.",
-      "Pascal Paoli y a séjourné, notamment au Palazzu, demeure de la famille Fabiani Malaspina, entre 1790 et 1796. Les cendres de Michel Rocard reposent dans le cimetière communal.",
+      "Pascal Paoli y a séjourné, notamment au Palazzu, demeure de la famille Fabiani Malaspina, entre 1790 et 1796. Le village attire aussi des personnalités : Jacques Dutronc y a trouvé un refuge de longue date, grâce à Françoise Hardy dans les années 1960, et les cendres de Michel Rocard reposent dans le cimetière communal.",
       "L'ambiance est conviviale et familiale, avec une vie villageoise animée surtout en été, tout en restant plus calme et résidentielle que L'Île-Rousse.",
     ],
   },
