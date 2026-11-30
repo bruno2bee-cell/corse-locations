@@ -22,6 +22,7 @@ export function Footer() {
               <li><Link href="/corse" className="hover:text-stone-200">Découvrir la Balagne</Link></li>
               <li><Link href="/corse/ile-rousse" className="hover:text-stone-200">Guide de L&apos;Île-Rousse</Link></li>
               <li><Link href="/corse/monticello" className="hover:text-stone-200">Guide de Monticello</Link></li>
+              <li><Link href="/corse/activites" className="hover:text-stone-200">Que faire en Balagne</Link></li>
               <li><Link href="/galerie" className="hover:text-stone-200">Galerie photo</Link></li>
             </ul>
           </nav>

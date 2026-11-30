@@ -270,6 +270,12 @@ export default async function LocationPage({
                   {townGuides[location.village].label} →
                 </Link>
               )}
+              <Link
+                href="/corse/activites"
+                className="mt-3 block text-sm font-medium text-dusk-900 underline decoration-terracotta decoration-2 underline-offset-4 hover:text-terracotta"
+              >
+                Que faire en Balagne ? Activités, randonnées et visites →
+              </Link>
             </div>
 
             {/* Carte */}

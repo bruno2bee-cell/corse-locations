@@ -1,13 +1,38 @@
 import Image from "next/image";
 import Link from "next/link";
-import type { TownGuide } from "@/config/guides";
+import type { GuideItem, TownGuide } from "@/config/guides";
 import { getImageAlt } from "@/config/imageAlts";
 import { getLocationBySlug } from "@/config/locations";
 import { CoastlineTrace } from "@/components/CoastlineTrace";
 
 const siteUrl = "https://www.tignoso.com";
 
-// Mise en page commune des guides de ville (/corse/ile-rousse, /corse/monticello).
+function GuideItemList({ items }: { items: GuideItem[] }) {
+  return (
+    <ul className="mt-6 space-y-3">
+      {items.map((item) => (
+        <li key={item.name} className="border-l-2 border-terracotta pl-4">
+          <p className="font-medium text-dusk-900">
+            {item.href ? (
+              <Link
+                href={item.href}
+                className="underline decoration-terracotta decoration-2 underline-offset-4 hover:text-terracotta"
+              >
+                {item.name}
+              </Link>
+            ) : (
+              item.name
+            )}
+          </p>
+          {item.text && <p className="text-sm text-dusk-700">{item.text}</p>}
+        </li>
+      ))}
+    </ul>
+  );
+}
+
+// Mise en page commune des guides (/corse/ile-rousse, /corse/monticello,
+// /corse/activites).
 export function TownGuidePage({
   guide,
   path,
@@ -17,7 +42,10 @@ export function TownGuidePage({
   path: string;
   heading: string; // titre h1 affiché
 }) {
-  const stayLocation = getLocationBySlug(guide.stay.locationSlug);
+  const stays = guide.stays.flatMap((stay) => {
+    const location = getLocationBySlug(stay.locationSlug);
+    return location ? [{ ...stay, location }] : [];
+  });
 
   const jsonLd = [
     {
@@ -27,11 +55,13 @@ export function TownGuidePage({
       description: guide.intro[0],
       url: `${siteUrl}${path}`,
       image: `${siteUrl}${guide.heroImage}`,
-      geo: {
-        "@type": "GeoCoordinates",
-        latitude: guide.coordinates.lat,
-        longitude: guide.coordinates.lng,
-      },
+      ...(guide.coordinates && {
+        geo: {
+          "@type": "GeoCoordinates",
+          latitude: guide.coordinates.lat,
+          longitude: guide.coordinates.lng,
+        },
+      }),
       containedInPlace: { "@type": "Place", name: "Balagne, Corse" },
     },
     {
@@ -40,7 +70,7 @@ export function TownGuidePage({
       itemListElement: [
         { "@type": "ListItem", position: 1, name: "Accueil", item: siteUrl },
         { "@type": "ListItem", position: 2, name: "La Balagne", item: `${siteUrl}/corse` },
-        { "@type": "ListItem", position: 3, name: guide.name, item: `${siteUrl}${path}` },
+        { "@type": "ListItem", position: 3, name: guide.breadcrumbLabel ?? guide.name, item: `${siteUrl}${path}` },
       ],
     },
   ];
@@ -117,16 +147,13 @@ export function TownGuidePage({
                   </p>
                 ))}
               </div>
-              {section.items && (
-                <ul className="mt-6 space-y-3">
-                  {section.items.map((item) => (
-                    <li key={item.name} className="border-l-2 border-terracotta pl-4">
-                      <p className="font-medium text-dusk-900">{item.name}</p>
-                      {item.text && <p className="text-sm text-dusk-700">{item.text}</p>}
-                    </li>
-                  ))}
-                </ul>
-              )}
+              {section.items && <GuideItemList items={section.items} />}
+              {section.groups?.map((group) => (
+                <div key={group.title} className="mt-8">
+                  <h3 className="font-display text-xl text-dusk-900">{group.title}</h3>
+                  <GuideItemList items={group.items} />
+                </div>
+              ))}
             </div>
             {section.image && (
               <div
@@ -149,38 +176,54 @@ export function TownGuidePage({
 
       <div className="mx-auto max-w-3xl px-6 py-16">
         <p className="text-lg leading-relaxed text-dusk-700">{guide.conclusion}</p>
+        {path !== "/corse/activites" && (
+          <Link
+            href="/corse/activites"
+            className="mt-6 inline-block text-sm font-medium text-dusk-900 underline decoration-terracotta decoration-2 underline-offset-4 hover:text-terracotta"
+          >
+            Toutes les activités en Balagne : mer, randonnées, villages et musées →
+          </Link>
+        )}
       </div>
 
       {/* Où séjourner */}
-      {stayLocation && (
+      {stays.length > 0 && (
         <section className="relative overflow-hidden bg-dusk-900 py-20 text-whitewash">
           <CoastlineTrace className="absolute inset-x-0 top-0 h-16 w-full text-stone-400/20" />
-          <div className="mx-auto grid max-w-6xl items-center gap-10 px-6 lg:grid-cols-2">
-            <div>
-              <p className="font-mono text-xs uppercase tracking-[0.2em] text-stone-200">
-                Où séjourner à {guide.name}
-              </p>
-              <h2 className="mt-3 font-display text-3xl sm:text-4xl">{stayLocation.name}</h2>
-              <p className="mt-4 text-whitewash/80">{stayLocation.shortDescription}</p>
-              <p className="mt-3 text-whitewash/80">
-                {guide.stay.note}
-              </p>
-              <Link
-                href={`/locations/${stayLocation.slug}`}
-                className="mt-8 inline-block rounded-full bg-terracotta px-7 py-3 text-sm font-medium text-whitewash transition-colors hover:bg-terracotta-dark"
-              >
-                {guide.stay.cta}
-              </Link>
-            </div>
-            <div className="relative aspect-[4/3] overflow-hidden rounded-2xl">
-              <Image
-                src={stayLocation.coverImage}
-                alt={getImageAlt(stayLocation.coverImage, stayLocation.name)}
-                fill
-                sizes="(max-width: 1024px) 100vw, 576px"
-                className="object-cover"
-              />
-            </div>
+          <div className="mx-auto max-w-6xl space-y-16 px-6">
+            {stays.map(({ location, note, cta }, i) => (
+              <div key={location.slug} className="grid items-center gap-10 lg:grid-cols-2">
+                <div>
+                  {i === 0 && (
+                    <p className="font-mono text-xs uppercase tracking-[0.2em] text-stone-200">
+                      {guide.stayTitle}
+                    </p>
+                  )}
+                  <h2 className="mt-3 font-display text-3xl sm:text-4xl">{location.name}</h2>
+                  <p className="mt-4 text-whitewash/80">{location.shortDescription}</p>
+                  <p className="mt-3 text-whitewash/80">{note}</p>
+                  <Link
+                    href={`/locations/${location.slug}`}
+                    className="mt-8 inline-block rounded-full bg-terracotta px-7 py-3 text-sm font-medium text-whitewash transition-colors hover:bg-terracotta-dark"
+                  >
+                    {cta}
+                  </Link>
+                </div>
+                <div
+                  className={`relative aspect-[4/3] overflow-hidden rounded-2xl ${
+                    i % 2 === 1 ? "lg:order-first" : ""
+                  }`}
+                >
+                  <Image
+                    src={location.coverImage}
+                    alt={getImageAlt(location.coverImage, location.name)}
+                    fill
+                    sizes="(max-width: 1024px) 100vw, 576px"
+                    className="object-cover"
+                  />
+                </div>
+              </div>
+            ))}
           </div>
         </section>
       )}

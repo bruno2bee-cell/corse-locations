@@ -147,9 +147,12 @@ export const ileRousseGuide: TownGuide = {
   sections,
   conclusion:
     "L'Île-Rousse séduit par son équilibre unique : une plage de sable fin en plein cœur de ville, un patrimoine lié à Pascal Paoli, des couchers de soleil inoubliables sur les roches rouges et un accès facile à toute la beauté de la Balagne.",
-  stay: {
-    locationSlug: "isula-rossa-bellavista",
-    note: "Le centre-ville, la plage et le port sont à 10 minutes à pied.",
-    cta: "Découvrir l'appartement avec jacuzzi à L'Île-Rousse",
-  },
+  stayTitle: "Où séjourner à L'Île-Rousse",
+  stays: [
+    {
+      locationSlug: "isula-rossa-bellavista",
+      note: "Le centre-ville, la plage et le port sont à 10 minutes à pied.",
+      cta: "Découvrir l'appartement avec jacuzzi à L'Île-Rousse",
+    },
+  ],
 };

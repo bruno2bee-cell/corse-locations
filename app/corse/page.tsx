@@ -72,6 +72,12 @@ export default function CorsePage() {
         >
           Notre guide de Monticello : village perché, patrimoine et parc de Saleccia →
         </Link>
+        <Link
+          href="/corse/activites"
+          className="mt-3 block text-sm font-medium text-dusk-900 underline decoration-terracotta decoration-2 underline-offset-4 hover:text-terracotta"
+        >
+          Que faire en Balagne ? Sports nautiques, randonnées, villages et musées →
+        </Link>
       </div>
 
       {regionSections.map((section, i) => (

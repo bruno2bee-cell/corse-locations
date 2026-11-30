@@ -143,9 +143,12 @@ export const monticelloGuide: TownGuide = {
   sections,
   conclusion:
     "Monticello séduit par son équilibre unique : l'authenticité d'un village perché méditerranéen, des vues à couper le souffle, la proximité immédiate de la mer et des plages, et une offre d'activités variée sans perdre son caractère résidentiel et paisible. L'endroit idéal pour combiner charme villageois, nature et accès facile aux atouts de la Balagne.",
-  stay: {
-    locationSlug: "casa-tignoso",
-    note: "La plage la plus proche est à 400 mètres de la villa, la supérette et la boulangerie à 250 mètres.",
-    cta: "Découvrir la villa avec piscine chauffée à Monticello",
-  },
+  stayTitle: "Où séjourner à Monticello",
+  stays: [
+    {
+      locationSlug: "casa-tignoso",
+      note: "La plage la plus proche est à 400 mètres de la villa, la supérette et la boulangerie à 250 mètres.",
+      cta: "Découvrir la villa avec piscine chauffée à Monticello",
+    },
+  ],
 };
