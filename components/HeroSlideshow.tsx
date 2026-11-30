@@ -6,7 +6,7 @@ import { useEffect, useState } from "react";
 const slides = [
   {
     src: "/images/corse/hero.jpg",
-    alt: "Vue sur la côte de la Balagne, mer turquoise et village perché",
+    alt: "Crique aux eaux turquoise et rochers de granit en Corse",
   },
   {
     src: "/images/villa-mare/cover.jpg",

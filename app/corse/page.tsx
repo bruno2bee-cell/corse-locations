@@ -41,7 +41,7 @@ export default function CorsePage() {
       <section className="relative flex h-[50vh] items-end overflow-hidden bg-dusk-900">
         <Image
           src="/images/corse/hero-region.jpg"
-          alt="Panorama de la Balagne"
+          alt={getImageAlt("/images/corse/hero-region.jpg", "Panorama de la Balagne")}
           fill
           priority
           sizes="100vw"

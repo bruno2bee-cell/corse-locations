@@ -50,8 +50,9 @@ export const imageAlts: Record<string, string> = {
   "/images/casa-monte/corner-sport.jpg": `Coin sport du penthouse — ${BELLAVISTA}`,
 
   // --- La Balagne ---
-  "/images/corse/hero.jpg": "Côte de la Balagne, mer turquoise et village perché",
-  "/images/corse/hero-region.jpg": "Panorama de la Balagne, Haute-Corse",
+  "/images/corse/hero.jpg": "Crique aux eaux turquoise et rochers de granit en Corse",
+  "/images/corse/hero-region.jpg": "Citadelle de Calvi illuminée au crépuscule, en Balagne",
+  "/images/corse/og-cover.jpg": `Piscine chauffée de Casa Tignoso à Monticello et jacuzzi vue mer d'IsulaRossa Bellavista à L'Île-Rousse`,
   "/images/corse/plage-1.jpg": "Plage de sable fin aux eaux turquoise en Balagne",
   "/images/corse/plage-2.jpg": "Bord de mer en Balagne, côte nord-ouest de la Corse",
   "/images/corse/plage-3.jpg": "Plage de Balagne entre Calvi et L'Île-Rousse",
