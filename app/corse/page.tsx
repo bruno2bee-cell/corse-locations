@@ -1,6 +1,7 @@
 import Image from "next/image";
 import type { Metadata } from "next";
 import { regionIntro, regionSections } from "@/config/region";
+import { getImageAlt } from "@/config/imageAlts";
 
 export const metadata: Metadata = {
   title: "Découvrir la Balagne",
@@ -84,7 +85,7 @@ export default function CorsePage() {
                   >
                     <Image
                       src={src}
-                      alt={`${section.title} — photo ${idx + 1}`}
+                      alt={getImageAlt(src, `${section.title} — photo ${idx + 1}`)}
                       fill
                       sizes="(max-width: 1024px) 100vw, 50vw"
                       className="object-cover"

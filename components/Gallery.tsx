@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import { ChevronLeft, ChevronRight, X } from "lucide-react";
+import { getImageAlt } from "@/config/imageAlts";
 
 export function Gallery({ images, alt }: { images: string[]; alt: string }) {
   const [openIndex, setOpenIndex] = useState<number | null>(null);
@@ -48,7 +49,7 @@ export function Gallery({ images, alt }: { images: string[]; alt: string }) {
           >
             <Image
               src={src}
-              alt={`${alt} — photo ${i + 1}`}
+              alt={getImageAlt(src, `${alt} — photo ${i + 1}`)}
               fill
               sizes="(max-width: 640px) 50vw, 33vw"
               className="object-cover transition-transform duration-500 group-hover:scale-105"
@@ -85,7 +86,7 @@ export function Gallery({ images, alt }: { images: string[]; alt: string }) {
           <div className="relative h-[70vh] w-full max-w-4xl">
             <Image
               src={images[openIndex]}
-              alt={`${alt} — photo ${openIndex + 1} sur ${images.length}`}
+              alt={getImageAlt(images[openIndex], `${alt} — photo ${openIndex + 1}`)}
               fill
               sizes="90vw"
               className="object-contain"

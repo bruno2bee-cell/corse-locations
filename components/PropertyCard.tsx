@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { Bed, Users } from "lucide-react";
 import type { Location } from "@/config/locations";
+import { getImageAlt } from "@/config/imageAlts";
 
 export function PropertyCard({ location, priority = false }: { location: Location; priority?: boolean }) {
   return (
@@ -12,7 +13,7 @@ export function PropertyCard({ location, priority = false }: { location: Locatio
       <div className="relative aspect-[4/3] overflow-hidden">
         <Image
           src={location.coverImage}
-          alt={location.name}
+          alt={getImageAlt(location.coverImage, location.name)}
           fill
           priority={priority}
           sizes="(max-width: 768px) 100vw, 50vw"

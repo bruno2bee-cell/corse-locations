@@ -5,6 +5,7 @@ import type { Metadata } from "next";
 import { Bath, Bed, Maximize, MapPin, Users } from "lucide-react";
 import { amenityLabels, locations, getLocationBySlug } from "@/config/locations";
 import { Gallery } from "@/components/Gallery";
+import { getImageAlt } from "@/config/imageAlts";
 import { AvailabilityCalendar } from "@/components/AvailabilityCalendar";
 import { LocationMap } from "@/components/LocationMap";
 
@@ -105,7 +106,7 @@ export default async function LocationPage({
       <section className="relative flex h-[60vh] items-end overflow-hidden bg-dusk-900">
         <Image
     src={location.coverImage}
-    alt={location.name}
+    alt={getImageAlt(location.coverImage, location.name)}
     fill
     priority
     sizes="100vw"

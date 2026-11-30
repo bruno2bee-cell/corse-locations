@@ -49,7 +49,7 @@ export function GalleryFiltered() {
         ))}
       </div>
       <div className="mt-8">
-        <Gallery images={imagesByFilter[active]} alt="Balagne Terra" />
+        <Gallery images={imagesByFilter[active]} alt="Galerie Tignoso" />
       </div>
     </div>
   );
