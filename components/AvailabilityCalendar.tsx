@@ -82,7 +82,7 @@ export function AvailabilityCalendar({
   return (
     <div className="rounded-2xl border border-dusk-700/10 bg-white p-6 shadow-sm">
       <div className="flex items-center justify-between">
-        <h3 className="font-display text-lg text-dusk-900">Disponibilités</h3>
+        <h2 className="font-display text-lg text-dusk-900">Disponibilités</h2>
         <div className="flex items-center gap-1">
           <button
             type="button"

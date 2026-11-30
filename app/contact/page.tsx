@@ -38,7 +38,7 @@ export default function ContactPage() {
 
         <aside className="space-y-6 text-sm text-dusk-700">
           <div>
-            <p className="font-display text-lg text-dusk-900">Coordonnées</p>
+            <h2 className="font-display text-lg text-dusk-900">Coordonnées</h2>
             <p className="mt-2">
  <a href="mailto:contact@tignoso.com" className="hover:text-terracotta transition-colors">
   contact@tignoso.com
@@ -51,7 +51,7 @@ export default function ContactPage() {
 </p>
           </div>
         <div>
-  <p className="font-display text-lg text-dusk-900">Réseaux</p>
+  <h2 className="font-display text-lg text-dusk-900">Réseaux</h2>
   <p className="mt-2 space-y-1">
     <span className="block">
       Facebook : <a href="https://www.facebook.com/ISULAROSSABELLAVISTA?locale=fr_FR" target="_blank" rel="noopener noreferrer" className="hover:text-terracotta transition-colors">IsulaRossaBellavista</a> · <a href="https://www.facebook.com/profile.php?id=100087383082515&locale=fr_FR" target="_blank" rel="noopener noreferrer" className="hover:text-terracotta transition-colors">A Casa Tignoso</a>
@@ -62,7 +62,7 @@ export default function ContactPage() {
   </p>
 </div>
           <div>
-            <p className="font-display text-lg text-dusk-900">Réservation directe</p>
+            <h2 className="font-display text-lg text-dusk-900">Réservation directe</h2>
             <p className="mt-2">
               Pour réserver, passez par nos annonces Airbnb / Booking
               (liens sur chaque page location) ou écrivez-nous ici pour une
