@@ -213,7 +213,7 @@ qui dominent la mer.
             <a href="https://tourist.com/p/111736" target="_blank" rel="noopener">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src="https://badge.tourist.com/badge/111736.svg?variant=award&theme=dark&msg=discount&lang=en&v=2"
+                src="https://badge.tourist.com/badge/111736.svg?variant=award&theme=light&msg=discount&lang=en&v=2"
                 width={132}
                 height={156}
                 loading="lazy"
