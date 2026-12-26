@@ -208,6 +208,20 @@ qui dominent la mer.
           >
             Écrivez-nous
           </Link>
+          {/* Badge partenaire Tourist.com : image générée par leur serveur, à laisser telle quelle */}
+          <div className="mt-12 flex justify-center">
+            <a href="https://tourist.com/p/111736" target="_blank" rel="noopener">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src="https://badge.tourist.com/badge/111736.svg?variant=award&theme=dark&msg=discount&lang=en&v=2"
+                width={132}
+                height={156}
+                loading="lazy"
+                alt="Tourist Friendly – verified partner on Tourist.com"
+                className="h-auto w-[132px] max-w-full border-0"
+              />
+            </a>
+          </div>
         </div>
       </section>
     </>
